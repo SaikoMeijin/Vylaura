@@ -1,0 +1,20 @@
+{
+  /*
+   * PRODUCTION BUILD ONLY. tsconfig.json is the editor/typecheck view and
+   * deliberately includes drizzle.config.ts and the tests; neither belongs in
+   * the shipped image.
+   *
+   * rootDir is pinned to src so the entrypoint lands at dist/server.js, which
+   * is what `npm start` runs. With rootDir inferred (the default), adding
+   * drizzle.config.ts to the program widened the common root to the package
+   * directory and everything was emitted one level down at dist/src/, so
+   * `npm start` failed with ERR_MODULE_NOT_FOUND on a fresh deploy.
+   */
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist", "src/**/*.test.ts"]
+}

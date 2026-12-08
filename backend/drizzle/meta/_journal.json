@@ -1,0 +1,258 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1788009125207,
+      "tag": "0000_jazzy_mephisto",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1788009153595,
+      "tag": "0001_rls_and_invoice_number",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1788009507695,
+      "tag": "0002_rls_constraints_and_invoice_fn",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1788015231800,
+      "tag": "0003_fix_invoice_item_combo_check",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1788016091875,
+      "tag": "0004_invoice_discount_breakdown",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1788017760472,
+      "tag": "0005_drop_service_category_text",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1788017779431,
+      "tag": "0006_service_categories_gender_variable_price",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1788017804769,
+      "tag": "0007_rls_all_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1788144534500,
+      "tag": "0008_payment_method_card",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1788147452191,
+      "tag": "0009_whatsapp_campaign",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1788188965779,
+      "tag": "0010_purge_legacy_membership",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1788189241302,
+      "tag": "0011_membership_v2_drop_legacy",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1788189250601,
+      "tag": "0012_membership_v2_tiers",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1788189304609,
+      "tag": "0013_membership_v2_rules_and_tiers",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1788189964063,
+      "tag": "0014_invoice_item_benefit_amount",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1788391604037,
+      "tag": "0015_audit_log",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1788408834622,
+      "tag": "0016_customer_anonymised_at",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1788408843634,
+      "tag": "0017_customer_phone_allows_anonymised",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1788409468689,
+      "tag": "0018_customer_marketing_opt_out",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1788452730943,
+      "tag": "0019_archive_with_branch",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1788453136000,
+      "tag": "0020_whatsapp_opt_in",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1788467758639,
+      "tag": "0021_backfill_consent_and_hours",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1788467820737,
+      "tag": "0022_renewal_reminder",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1788468028544,
+      "tag": "0023_branch_google_oauth",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1788471090190,
+      "tag": "0024_platform_admin_and_franchise_details",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1788471103561,
+      "tag": "0025_platform_admin_rls_and_bootstrap",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1788472428057,
+      "tag": "0026_membership_discount_percent",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1788472488058,
+      "tag": "0027_second_platform_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1788582750892,
+      "tag": "0028_neat_nightmare",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1788582766583,
+      "tag": "0029_terms_acceptance_rls",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1788582850864,
+      "tag": "0030_terms_acceptance_no_truncate",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1788584385442,
+      "tag": "0031_terms_acceptance_mutation_hatch",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1788757596071,
+      "tag": "0032_invoice_split_payment_and_backdating",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "7",
+      "when": 1788762244196,
+      "tag": "0033_invoice_item_tips",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "7",
+      "when": 1789008337905,
+      "tag": "0034_attendance_and_service_discount",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "7",
+      "when": 1790884229800,
+      "tag": "0035_rls_every_table_again",
+      "breakpoints": true
+    }
+  ]
+}

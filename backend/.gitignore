@@ -1,0 +1,21 @@
+node_modules/
+dist/
+
+# Secrets. NEVER commit these.
+#
+# The glob matters. `.env` alone matches ONLY a file called exactly `.env`, so
+# `.env.production` and `.env.development.backup` - both of which the
+# deployment runbook tells you to create while pointing migrations at
+# production - were tracked and one `git add -A` from being published.
+# `.env*` catches every variant; the negation below keeps the template.
+.env*
+
+# Keep the template committed
+!.env.example
+
+*.log
+.DS_Store
+
+*.pdf
+
+*.xlsx

@@ -1,0 +1,1 @@
+ALTER TABLE "membership_plan" ADD COLUMN "discount_percent" numeric(5, 2) DEFAULT '0' NOT NULL;

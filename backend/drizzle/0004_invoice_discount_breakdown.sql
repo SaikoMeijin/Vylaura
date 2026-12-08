@@ -1,0 +1,1 @@
+ALTER TABLE "invoice" ADD COLUMN "discount_breakdown" jsonb DEFAULT '{"applied":[],"removed":[]}'::jsonb NOT NULL;
